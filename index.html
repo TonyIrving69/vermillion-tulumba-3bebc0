@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8">
+<title>Tapin</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tapin"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="ikon-180.png"><link rel="icon" href="ikon-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="view"><p class="load">Dukar fram din dagbok…</p></main>
+<div id="cap" aria-hidden="true"></div>
+<nav id="tabs" aria-label="Huvudmeny"></nav>
+<div id="over" hidden role="dialog" aria-modal="true"></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="nutrients.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script>navigator.serviceWorker?.register('sw.js').then(r=>document.addEventListener('visibilitychange',()=>document.hidden||r.update().catch(()=>{})))</script>
+</body></html>

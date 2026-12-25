@@ -1,0 +1,5 @@
+Livsmedelsverkets livsmedelsdatabas (CC BY 4.0).
+Open Food Facts, openfoodfacts.org (Open Database License 1.0). butiksvaror.json är en bearbetning och delas under samma licens.
+USDA FoodData Central (aminosyror, fiberandelar).
+Standard Tables of Food Composition in Japan 2020 (fiberandelar).
+ZXing (Apache 2.0).
